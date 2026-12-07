@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Experiencias digitales para restaurantes, hoteles, clubes de playa y eventos.">
+
+    <title>ViceWave Studio | Inicio</title>
+
+    <!-- Tailwind -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.18"></script>
+
+    <!-- Fuentes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS personalizado -->
+    <link rel="stylesheet" href="./css/site.css">
+</head>
+
+<body class="bg-(--bg) text-(--text)">
+
+    <!-- Encabezado -->
+    <header class="bg-(--surface) border-b border-(--line)">
+
+        <div class="max-w-7xl mx-auto px-4 py-4 flex flex-wrap justify-between items-center gap-4">
+
+            <a href="index.html" class="text-2xl font-bold">
+                ViceWave Studio
+            </a>
+
+            <!-- Menú de escritorio -->
+            <nav class="hidden md:flex gap-6" aria-label="Navegación principal">
+
+                <a href="index.html" aria-current="page">
+                    Inicio
+                </a>
+
+                <a href="servicios.html">Servicios</a>
+
+                <a href="contacto.html">Contacto</a>
+
+            </nav>
+
+            <!-- Menú móvil -->
+            <details class="md:hidden">
+
+                <summary class="cursor-pointer border border-(--control) rounded-lg px-4 py-3">
+                    Menú
+                </summary>
+
+                <nav class="flex flex-col gap-2 mt-3" aria-label="Navegación móvil">
+
+                    <a href="index.html" aria-current="page">
+                        Inicio
+                    </a>
+
+                    <a href="servicios.html">Servicios</a>
+
+                    <a href="contacto.html">Contacto</a>
+
+                </nav>
+
+            </details>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- Portada -->
+        <section class="bg-linear-to-br from-(--bg) to-(--tint)">
+
+            <div class="max-w-7xl mx-auto px-4 py-16 grid grid-cols-1 lg:grid-cols-2 items-center gap-8">
+
+                <!-- Textos y enlaces -->
+                <div class="min-w-0">
+
+                    <p class="text-(--mint) font-semibold uppercase mb-4">
+                        Diseño y tecnología para negocios costeros
+                    </p>
+
+                    <h1 class="text-4xl sm:text-5xl md:text-7xl leading-tight">
+
+                        Experiencias digitales
+
+                        <span class="highlight block">
+                            con alma de costa
+                        </span>
+
+                    </h1>
+
+                    <p class="text-(--muted) mt-6">
+                        Diseñamos marcas, sitios web y recorridos de reserva
+                        para restaurantes, clubes de playa, hoteles y eventos.
+                    </p>
+
+                    <div class="flex flex-wrap gap-4 mt-8">
+
+                        <a href="contacto.html#formulario" class="primary-action">
+                            Hablemos de tu proyecto
+                        </a>
+
+                        <a href="#proyectos" class="secondary-action">
+                            Ver proyectos
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- Imagen costera -->
+                <div>
+
+                    <img src="./img/costera.jpg"
+                         alt="Paisaje costero con palmeras y vista al mar"
+                         width="1200"
+                         height="900"
+                         class="w-full aspect-4/3 object-cover rounded-2xl">
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Qué hacemos -->
+        <section class="max-w-7xl mx-auto px-4 py-16">
+
+            <div class="flex flex-wrap justify-between items-center gap-4 mb-8">
+
+                <h2 class="text-4xl">
+                    Qué hacemos
+                </h2>
+
+                <a href="servicios.html"
+                   class="text-(--accent) font-semibold underline underline-offset-4 min-h-11 inline-flex items-center">
+
+                    Ver los servicios
+
+                </a>
+
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                <!-- Servicio 1 -->
+                <article class="bg-(--surface) border border-(--line) rounded-2xl p-6">
+
+                    <h3 class="text-2xl mb-3">
+                        Branding e identidad
+                    </h3>
+
+                    <p class="text-(--muted)">
+                        Identidad visual y tono para que tu marca
+                        se reconozca en la calle y en pantalla.
+                    </p>
+
+                </article>
+
+
+                <!-- Servicio 2 -->
+                <article class="bg-(--surface) border border-(--line) rounded-2xl p-6">
+
+                    <h3 class="text-2xl mb-3">
+                        Experiencias web
+                    </h3>
+
+                    <p class="text-(--muted)">
+                        Sitios para consultar una carta, conocer un hotel
+                        o elegir qué hacer el fin de semana.
+                    </p>
+
+                </article>
+
+
+                <!-- Servicio 3 -->
+                <article class="bg-(--surface) border border-(--line) rounded-2xl p-6">
+
+                    <h3 class="text-2xl mb-3">
+                        Sistemas de reservas
+                    </h3>
+
+                    <p class="text-(--muted)">
+                        Flujos para encontrar fechas, elegir cupos
+                        y pedir una mesa o una habitación.
+                    </p>
+
+                </article>
+
+
+                <!-- Servicio 4 -->
+                <article class="bg-(--surface) border border-(--line) rounded-2xl p-6">
+
+                    <h3 class="text-2xl mb-3">
+                        Campañas y crecimiento
+                    </h3>
+
+                    <p class="text-(--muted)">
+                        Piezas de lanzamiento para presentar una temporada,
+                        un evento o una apertura.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- De la calle a la pantalla -->
+        <section class="bg-(--tint) px-4 py-16">
+
+            <div class="max-w-7xl mx-auto">
+
+                <h2 class="text-4xl mb-6">
+                    De la calle a la pantalla
+                </h2>
+
+                <div class="max-w-3xl">
+
+                    <p class="text-(--muted) mb-4">
+                        Tomamos el ritmo, los colores y la forma de atender
+                        de cada lugar y los llevamos a su identidad,
+                        su web y sus reservas.
+                    </p>
+
+                    <p class="text-(--muted) mb-8">
+                        Una carta en el celular, una página para elegir
+                        habitación o una entrada para un festival son parte
+                        de la misma visita. Diseñamos esas piezas para que
+                        la gente sepa qué hacer en cada paso.
+                    </p>
+
+                </div>
+
+                <h3 class="text-3xl mb-6">
+                    Métricas de demostración
+                </h3>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+
+                    <!-- Métrica 1 -->
+                    <div class="bg-(--surface) border border-(--line) rounded-2xl p-6 text-center">
+
+                        <p class="text-5xl font-bold text-(--accent)">
+                            12
+                        </p>
+
+                        <p class="text-(--muted) mt-2">
+                            Proyectos de concepto
+                        </p>
+
+                    </div>
+
+
+                    <!-- Métrica 2 -->
+                    <div class="bg-(--surface) border border-(--line) rounded-2xl p-6 text-center">
+
+                        <p class="text-5xl font-bold text-(--accent)">
+                            8
+                        </p>
+
+                        <p class="text-(--muted) mt-2">
+                            Marcas en el portafolio
+                        </p>
+
+                    </div>
+
+
+                    <!-- Métrica 3 -->
+                    <div class="bg-(--surface) border border-(--line) rounded-2xl p-6 text-center">
+
+                        <p class="text-5xl font-bold text-(--accent)">
+                            72 %
+                        </p>
+
+                        <p class="text-(--muted) mt-2">
+                            Consultas desde móvil
+                        </p>
+
+                    </div>
+
+
+                    <!-- Métrica 4 -->
+                    <div class="bg-(--surface) border border-(--line) rounded-2xl p-6 text-center">
+
+                        <p class="text-5xl font-bold text-(--accent)">
+                            2
+                        </p>
+
+                        <p class="text-(--muted) mt-2">
+                            Pasos menos para reservar
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Proyectos -->
+        <section id="proyectos" class="max-w-7xl mx-auto px-4 py-16">
+
+            <p class="text-(--mint) font-semibold uppercase mb-2">
+                Portafolio ficticio
+            </p>
+
+            <h2 class="text-4xl mb-8">
+                Tres proyectos de costa
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+                <!-- Ocean Club -->
+                <article class="bg-(--surface) border border-(--line) rounded-2xl overflow-hidden">
+
+                    <div class="aspect-video bg-linear-to-br from-indigo-950 to-indigo-700 flex items-center justify-center p-4">
+
+                        <p class="text-4xl font-extrabold text-white text-center leading-none">
+                            OCEAN<br>CLUB
+                        </p>
+
+                    </div>
+
+                    <div class="p-6">
+
+                        <h3 class="text-2xl mb-2">
+                            Ocean Club
+                        </h3>
+
+                        <p class="text-(--muted)">
+                            Identidad, web y reservas para un club de playa.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Bahía Bistro -->
+                <article class="bg-(--surface) border border-(--line) rounded-2xl overflow-hidden">
+
+                    <div class="aspect-video bg-linear-to-br from-amber-100 to-orange-300 flex flex-col items-center justify-center p-4">
+
+                        <p class="text-4xl font-serif italic font-bold text-orange-950 text-center leading-none">
+                            Bahía<br>Bistro
+                        </p>
+
+                    </div>
+
+                    <div class="p-6">
+
+                        <h3 class="text-2xl mb-2">
+                            Bahía Bistro
+                        </h3>
+
+                        <p class="text-(--muted)">
+                            Identidad y carta digital para un restaurante
+                            frente al mar.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Coast Fest -->
+                <article class="bg-(--surface) border border-(--line) rounded-2xl overflow-hidden">
+
+                    <div class="aspect-video bg-linear-to-br from-purple-950 to-pink-800 flex flex-col items-center justify-center p-4">
+
+                        <p class="text-4xl text-amber-100 font-extrabold text-center leading-none">
+                            COAST<br>FEST
+                        </p>
+
+                    </div>
+
+                    <div class="p-6">
+
+                        <h3 class="text-2xl mb-2">
+                            Coast Fest
+                        </h3>
+
+                        <p class="text-(--muted)">
+                            Campaña, cartelera y entradas para un festival.
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- Testimonios -->
+        <section class="bg-(--tint) px-4 py-16">
+
+            <div class="max-w-7xl mx-auto">
+
+                <h2 class="text-4xl mb-3">
+                    Testimonios de ejemplo
+                </h2>
+
+                <p class="text-(--muted) mb-8">
+                    Las personas y citas son ficticias.
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+                    <!-- Testimonio 1 -->
+                    <article class="bg-(--surface) border border-(--line) rounded-2xl p-6">
+
+                        <blockquote>
+
+                            <p>
+                                «Ahora el equipo comparte el enlace de la carta
+                                y deja de mandar un PDF cada vez que cambia
+                                un plato».
+                            </p>
+
+                        </blockquote>
+
+                        <p class="text-(--accent) font-semibold mt-4">
+                            Julián, Bahía Bistro
+                        </p>
+
+                    </article>
+
+
+                    <!-- Testimonio 2 -->
+                    <article class="bg-(--surface) border border-(--line) rounded-2xl p-6">
+
+                        <blockquote>
+
+                            <p>
+                                «Quien llega desde el celular puede ver el horario
+                                y pedir una mesa en la misma pantalla».
+                            </p>
+
+                        </blockquote>
+
+                        <p class="text-(--accent) font-semibold mt-4">
+                            Marina, Ocean Club
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Cierre -->
+        <section class="text-center px-4 py-16">
+
+            <h2 class="text-4xl md:text-5xl mb-6">
+                ¿Listo para llevar tu negocio al siguiente nivel?
+            </h2>
+
+            <a href="contacto.html#formulario" class="primary-action">
+                Ir a contacto
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="bg-(--surface) border-t border-(--line) px-4 py-8">
+
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+
+            <div>
+
+                <p class="text-2xl font-bold">
+                    ViceWave Studio
+                </p>
+
+                <p class="text-(--muted)">
+                    Estudio ficticio. Proyectos de demostración.
+                </p>
+
+            </div>
+
+            <nav class="flex flex-wrap justify-center gap-6" aria-label="Navegación del pie de página">
+
+                <a href="index.html" aria-current="page">
+                    Inicio
+                </a>
+
+                <a href="servicios.html">Servicios</a>
+
+                <a href="contacto.html">Contacto</a>
+
+            </nav>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,206 @@
+/* Configuración de tipografías solicitadas / clases */
+:root {
+        /* Colores */
+    --bg: #FBF3EC;
+    --surface: #FFFAF6;
+    --tint: #F2E6E9;
+    --text: #27192C;
+    --muted: #604D61;
+    --line: #DECBD4;
+    --control: #9B7C94;
+    --accent: #922055;
+    --mint: #165E59;
+    --action-bg: #922055;
+    --action-text: #FFF9F5;
+    --focus: #6D1769;
+    --invalid: #A32044;
+
+        /* Fuentes */
+    --font-titles: "Barlow Condensed", sans-serif;
+    --font-highlight: Georgia, serif;
+    --font-body: system-ui, sans-serif;
+
+    color-scheme: light;
+}
+
+        /* Modo oscuro según el sistema */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg: #150F20;
+        --surface: #21172C;
+        --tint: #1C1427;
+        --text: #FFF2EA;
+        --muted: #D5C4D5;
+        --line: #45334D;
+        --control: #917C97;
+        --accent: #FFABD0;
+        --mint: #8AECE3;
+        --action-bg: #FFABD0;
+        --action-text: #311629;
+        --focus: #8AECE3;
+        --invalid: #FF9BA7;
+
+        color-scheme: dark;
+    }
+}
+
+html {
+    font-size: 16px;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: var(--font-body);
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-titles);
+    font-weight: 700;
+}
+
+h1 {
+    font-weight: 800;
+}
+
+.highlight {
+    font-family: var(--font-highlight);
+    font-style: italic;
+    font-weight: 400;
+    color: var(--accent);
+}
+
+button, input, select, textarea {
+    font-family: var(--font-body);
+    font-size: 1rem;
+}
+
+/* Accesibilidad mediante teclado (para tab)*/
+:focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 4px;
+}
+
+/* Botones principales */
+
+.primary-action {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 12px 24px;
+    background-color: var(--action-bg);
+    color: var(--action-text);
+    border-radius: 9999px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.primary-action:hover {
+    filter: brightness(0.9);
+}
+
+.primary-action:active {
+    transform: scale(0.97);
+}
+
+
+/* Botones secundarios */
+
+.secondary-action {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 12px 24px;
+    border: 1px solid var(--control);
+    border-radius: 9999px;
+    color: var(--text);
+    font-weight: 600;
+}
+
+.secondary-action:hover {
+    background-color: var(--tint);
+}
+
+.secondary-action:active {
+    transform: scale(0.97);
+}
+
+
+/* Campos del formulario */
+
+.form-control {
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    padding: 12px;
+    background-color: var(--bg);
+    color: var(--text);
+    border: 1px solid var(--control);
+    border-radius: 8px;
+    font-family: var(--font-body);
+    font-size: 16px;
+}
+
+.form-control:hover {
+    border-color: var(--accent);
+}
+
+
+/* Campos inválidos */
+
+.form-control:user-invalid {
+    border: 2px solid var(--invalid);
+}
+
+
+/* Foco del teclado */
+
+:focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 4px;
+}
+
+
+/* Navegación */
+
+nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+}
+
+nav a:hover {
+    color: var(--accent);
+    text-decoration: underline;
+}
+
+nav a:active {
+    opacity: 0.8;
+}
+
+
+/* Página activa */
+
+nav a[aria-current="page"] {
+    color: var(--accent);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 5px;
+}
+
+
+/* Menú y preguntas frecuentes */
+
+summary:hover {
+    color: var(--accent);
+}
+
+summary:active {
+    opacity: 0.8;
+}
+
+details[open] summary {
+    color: var(--accent);
+}
