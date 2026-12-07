@@ -108,9 +108,9 @@ Tiempo transcurrido: 10 min.
 
 El proyecto cuenta con las tres páginas solicitadas, una hoja de estilos compartida, una imagen costera, navegación entre páginas, temas claro y oscuro y un formulario con validación nativa.
 
-Repositorio: 
+Repositorio: https://github.com/IIBineyII/ViceWave_Studio
 
-Sitio publicado: [Enlace de GitHub Pages, si se publica].
+Sitio publicado: https://iibineyii.github.io/ViceWave_Studio/
 
 Pendientes
 
