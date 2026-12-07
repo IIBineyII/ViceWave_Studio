@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contacta con ViceWave Studio y solicita una demostración.">
+
+    <title>ViceWave Studio | Contacto</title>
+
+    <!-- Tailwind -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.18"></script>
+
+    <!-- Fuentes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS personalizado -->
+    <link rel="stylesheet" href="./css/site.css">
+</head>
+
+<body class="bg-(--bg) text-(--text)">
+
+    <!-- Encabezado -->
+    <header class="bg-(--surface) border-b border-(--line)">
+
+        <div class="max-w-7xl mx-auto px-4 py-4 flex flex-wrap justify-between items-center gap-4">
+
+            <a href="index.html" class="text-2xl font-bold">
+                ViceWave Studio
+            </a>
+
+            <!-- Menú de escritorio -->
+            <nav class="hidden md:flex gap-6" aria-label="Navegación principal">
+
+                <a href="index.html">Inicio</a>
+
+                <a href="servicios.html">Servicios</a>
+
+                <a href="contacto.html" aria-current="page">
+                    Contacto
+                </a>
+
+            </nav>
+
+            <!-- Menú móvil -->
+            <details class="md:hidden">
+
+                <summary class="cursor-pointer border border-(--control) rounded-lg px-4 py-3">
+                    Menú
+                </summary>
+
+                <nav class="flex flex-col gap-2 mt-3" aria-label="Navegación móvil">
+
+                    <a href="index.html">Inicio</a>
+
+                    <a href="servicios.html">Servicios</a>
+
+                    <a href="contacto.html" aria-current="page">
+                        Contacto
+                    </a>
+
+                </nav>
+
+            </details>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- Portada -->
+        <section class="bg-linear-to-br from-(--bg) to-(--tint)">
+
+            <div class="max-w-7xl mx-auto px-4 py-16">
+
+                <h1 class="text-5xl md:text-7xl">
+                    Hablemos de
+                    <span class="highlight">
+                        tu proyecto
+                    </span>
+                </h1>
+
+                <p class="text-(--muted) mt-6 max-w-2xl">
+                    Cuéntanos qué tipo de negocio tienes y qué
+                    te gustaría que tus visitantes pudieran hacer
+                    en línea.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Datos de contacto y formulario -->
+        <section class="max-w-7xl mx-auto px-4 py-16">
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+
+                <!-- Datos de contacto -->
+                <div>
+
+                    <h2 class="text-4xl mb-3">
+                        Datos de contacto
+                    </h2>
+
+                    <p class="text-(--muted) mb-6">
+                        Datos ficticios para el ejercicio.
+                    </p>
+
+                    <div class="border-b border-(--line) pb-4 mb-4">
+
+                        <p class="text-(--muted)">
+                            Correo electrónico
+                        </p>
+
+                        <p class="font-semibold wrap-break-word">
+                            hola@vicewavestudio.example
+                        </p>
+
+                    </div>
+
+                    <div class="border-b border-(--line) pb-4 mb-4">
+
+                        <p class="text-(--muted)">
+                            Teléfono
+                        </p>
+
+                        <p class="font-semibold">
+                            +1 (305) 555-0188
+                        </p>
+
+                    </div>
+
+                    <div class="border-b border-(--line) pb-4 mb-4">
+
+                        <p class="text-(--muted)">
+                            Ubicación
+                        </p>
+
+                        <p class="font-semibold">
+                            Ocean Drive, Miami
+                        </p>
+
+                    </div>
+
+                    <div>
+
+                        <p class="text-(--muted)">
+                            Horario
+                        </p>
+
+                        <p class="font-semibold">
+                            Lunes a viernes de 9:00 a. m. a 5:00 p. m.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Formulario -->
+                <form id="formulario"
+                      action="contacto.html#formulario"
+                      method="get"
+                      class="lg:col-span-2 min-w-0 bg-(--surface) border border-(--line) rounded-2xl p-5 md:p-8">
+
+                    <h2 class="text-4xl mb-3">
+                        Cuéntanos sobre tu proyecto
+                    </h2>
+
+                    <p class="text-(--muted) mb-6">
+                        Usa datos de ejemplo. Todos los campos son
+                        obligatorios. El botón comprueba el formulario
+                        en tu navegador.
+                    </p>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+
+                        <!-- Nombre -->
+                        <div>
+
+                            <label for="nombre" class="block font-semibold mb-2">
+                                Nombre
+                            </label>
+
+                            <input type="text"
+                                   id="nombre"
+                                   autocomplete="name"
+                                   required
+                                   class="form-control">
+
+                        </div>
+
+
+                        <!-- Correo electrónico -->
+                        <div>
+
+                            <label for="correo" class="block font-semibold mb-2">
+                                Correo electrónico
+                            </label>
+
+                            <input type="email"
+                                   id="correo"
+                                   autocomplete="email"
+                                   aria-describedby="ayuda-correo"
+                                   required
+                                   class="form-control">
+
+                            <p id="ayuda-correo" class="text-(--muted) mt-2 wrap-break-word">
+                                Ejemplo válido: persona@example.com
+                            </p>
+
+                        </div>
+
+
+                        <!-- Tipo de negocio -->
+                        <div>
+
+                            <label for="negocio" class="block font-semibold mb-2">
+                                Tipo de negocio
+                            </label>
+
+                            <select id="negocio" required class="form-control">
+
+                                <option value="">Selecciona una opción</option>
+
+                                <option value="restaurante">Restaurante o rooftop</option>
+
+                                <option value="club">Club de playa</option>
+
+                                <option value="hotel">Hotel</option>
+
+                                <option value="evento">Evento</option>
+
+                                <option value="otro">Otro</option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- Servicio de interés -->
+                        <div>
+
+                            <label for="servicio" class="block font-semibold mb-2">
+                                Servicio de interés
+                            </label>
+
+                            <select id="servicio" required class="form-control">
+
+                                <option value="">Selecciona una opción</option>
+
+                                <option value="branding">Branding e identidad</option>
+
+                                <option value="web">Experiencias web</option>
+
+                                <option value="reservas">Sistemas de reservas</option>
+
+                                <option value="campanas">Campañas y crecimiento</option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- Mensaje -->
+                        <div class="md:col-span-2">
+
+                            <label for="mensaje" class="block font-semibold mb-2">
+                                Mensaje
+                            </label>
+
+                            <textarea id="mensaje"
+                                      rows="5"
+                                      required
+                                      aria-describedby="ayuda-mensaje"
+                                      class="form-control resize-y"></textarea>
+
+                            <p id="ayuda-mensaje" class="text-(--muted) mt-2">
+                                Indica qué quieres mejorar y cuándo
+                                te gustaría empezar.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Botón -->
+                    <button type="submit" class="primary-action mt-6">
+                        Comprobar formulario
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+
+        <!-- Preguntas frecuentes -->
+        <section class="bg-(--tint) px-4 py-16">
+
+            <div class="max-w-4xl mx-auto">
+
+                <h2 class="text-4xl mb-8">
+                    Preguntas frecuentes
+                </h2>
+
+                <!-- Pregunta 1 -->
+                <details class="border-b border-(--line) py-2">
+
+                    <summary class="cursor-pointer font-semibold py-3 min-h-11">
+                        ¿Con qué negocios trabajan?
+                    </summary>
+
+                    <p class="text-(--muted) pb-4">
+                        Con restaurantes, clubes de playa, hoteles boutique
+                        y equipos que organizan eventos en la costa.
+                    </p>
+
+                </details>
+
+
+                <!-- Pregunta 2 -->
+                <details class="border-b border-(--line) py-2">
+
+                    <summary class="cursor-pointer font-semibold py-3 min-h-11">
+                        ¿Puedo contratar un solo servicio?
+                    </summary>
+
+                    <p class="text-(--muted) pb-4">
+                        Sí. Podemos trabajar solo en tu identidad,
+                        tu web, el recorrido de reservas o una campaña.
+                    </p>
+
+                </details>
+
+
+                <!-- Pregunta 3 -->
+                <details class="border-b border-(--line) py-2">
+
+                    <summary class="cursor-pointer font-semibold py-3 min-h-11">
+                        ¿Cuánto tarda un proyecto?
+                    </summary>
+
+                    <p class="text-(--muted) pb-4">
+                        El plazo depende de las piezas que necesites.
+                        Después de revisar el alcance, acordamos las fechas
+                        de cada etapa.
+                    </p>
+
+                </details>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="bg-(--surface) border-t border-(--line) px-4 py-8">
+
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+
+            <div>
+
+                <p class="text-2xl font-bold">
+                    ViceWave Studio
+                </p>
+
+                <p class="text-(--muted)">
+                    Estudio ficticio. Proyectos de demostración.
+                </p>
+
+            </div>
+
+            <nav class="flex flex-wrap justify-center gap-6" aria-label="Navegación del pie de página">
+
+                <a href="index.html">Inicio</a>
+
+                <a href="servicios.html">Servicios</a>
+
+                <a href="contacto.html" aria-current="page">
+                    Contacto
+                </a>
+
+            </nav>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
