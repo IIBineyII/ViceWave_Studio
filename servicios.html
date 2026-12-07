@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Servicios digitales para negocios costeros.">
+
+    <title>ViceWave Studio | Servicios</title>
+
+    <!-- Tailwind -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.18"></script>
+
+    <!-- Fuentes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS personalizado -->
+    <link rel="stylesheet" href="./css/site.css">
+</head>
+
+<body class="bg-(--bg) text-(--text)">
+
+    <!-- Encabezado -->
+    <header class="bg-(--surface) border-b border-(--line)">
+
+        <div class="max-w-7xl mx-auto px-4 py-4 flex flex-wrap justify-between items-center gap-4">
+
+            <a href="index.html" class="text-2xl font-bold">
+                ViceWave Studio
+            </a>
+
+            <!-- Menú de escritorio -->
+            <nav class="hidden md:flex gap-6" aria-label="Navegación principal">
+
+                <a href="index.html">Inicio</a>
+
+                <a href="servicios.html" aria-current="page">
+                    Servicios
+                </a>
+
+                <a href="contacto.html">Contacto</a>
+
+            </nav>
+
+            <!-- Menú móvil -->
+            <details class="md:hidden">
+
+                <summary class="cursor-pointer border border-(--control) rounded-lg px-4 py-3">
+                    Menú
+                </summary>
+
+                <nav class="flex flex-col gap-2 mt-3" aria-label="Navegación móvil">
+
+                    <a href="index.html">Inicio</a>
+
+                    <a href="servicios.html" aria-current="page">
+                        Servicios
+                    </a>
+
+                    <a href="contacto.html">Contacto</a>
+
+                </nav>
+
+            </details>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- Portada -->
+        <section class="bg-linear-to-br from-(--bg) to-(--tint)">
+
+            <div class="max-w-7xl mx-auto px-4 py-16">
+
+                <h1 class="text-5xl md:text-7xl">
+                    De la identidad
+                    <span class="highlight block">
+                        a la reserva
+                    </span>
+                </h1>
+
+                <p class="text-(--muted) mt-6 max-w-2xl">
+                    Cuatro formas de mejorar cómo la gente encuentra
+                    tu negocio, entiende qué ofreces y decide visitarte.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Tarjetas de servicios -->
+        <section class="max-w-7xl mx-auto px-4 py-16">
+
+            <h2 class="text-4xl mb-8">
+                Servicios para negocios costeros
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+                <!-- Servicio 1 -->
+                <article class="bg-(--surface) border border-(--line) rounded-2xl p-6">
+
+                    <h3 class="text-3xl mb-3">
+                        Branding e identidad
+                    </h3>
+
+                    <p class="text-(--muted) mb-4">
+                        Identidad visual y tono para que tu marca
+                        se reconozca en la calle y en pantalla.
+                    </p>
+
+                    <h4 class="text-xl mb-2">Alcance</h4>
+
+                    <p class="mb-4">
+                        Define colores, tipografía y voz.
+                    </p>
+
+                    <h4 class="text-xl mb-2">Beneficios</h4>
+
+                    <ul class="list-disc pl-5 mb-4">
+                        <li>Identidad consistente.</li>
+                        <li>Piezas fáciles de reutilizar.</li>
+                    </ul>
+
+                    <div class="bg-(--tint) rounded-2xl p-4">
+
+                        <h4 class="text-xl mb-2">Caso de ejemplo</h4>
+
+                        <p class="text-(--muted)">
+                            Un restaurante aplica el mismo sistema
+                            en la carta, la señalización y las plantillas.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Servicio 2 -->
+                <article class="bg-(--surface) border border-(--line) rounded-2xl p-6">
+
+                    <h3 class="text-3xl mb-3">
+                        Experiencias web
+                    </h3>
+
+                    <p class="text-(--muted) mb-4">
+                        Sitios para consultar una carta, conocer un hotel
+                        o elegir qué hacer el fin de semana.
+                    </p>
+
+                    <h4 class="text-xl mb-2">Alcance</h4>
+
+                    <p class="mb-4">
+                        Organiza el contenido y facilita las consultas
+                        desde móvil.
+                    </p>
+
+                    <h4 class="text-xl mb-2">Beneficios</h4>
+
+                    <ul class="list-disc pl-5 mb-4">
+                        <li>Lectura cómoda.</li>
+                        <li>Acceso claro a las consultas.</li>
+                    </ul>
+
+                    <div class="bg-(--tint) rounded-2xl p-4">
+
+                        <h4 class="text-xl mb-2">Caso de ejemplo</h4>
+
+                        <p class="text-(--muted)">
+                            Un hotel boutique muestra habitaciones,
+                            tarifas de referencia y cómo llegar.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Servicio 3 -->
+                <article class="bg-(--surface) border border-(--line) rounded-2xl p-6">
+
+                    <h3 class="text-3xl mb-3">
+                        Sistemas de reservas
+                    </h3>
+
+                    <p class="text-(--muted) mb-4">
+                        Flujos para encontrar fechas, elegir cupos
+                        y pedir una mesa o una habitación.
+                    </p>
+
+                    <h4 class="text-xl mb-2">Alcance</h4>
+
+                    <p class="mb-4">
+                        Presenta fechas, horarios y cupos.
+                    </p>
+
+                    <h4 class="text-xl mb-2">Beneficios</h4>
+
+                    <ul class="list-disc pl-5 mb-4">
+                        <li>Menos pasos para consultar.</li>
+                        <li>Disponibilidad clara.</li>
+                    </ul>
+
+                    <div class="bg-(--tint) rounded-2xl p-4">
+
+                        <h4 class="text-xl mb-2">Caso de ejemplo</h4>
+
+                        <p class="text-(--muted)">
+                            Un club de playa muestra su capacidad
+                            antes de pedir datos.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Servicio 4 -->
+                <article class="bg-(--surface) border border-(--line) rounded-2xl p-6">
+
+                    <h3 class="text-3xl mb-3">
+                        Campañas y crecimiento
+                    </h3>
+
+                    <p class="text-(--muted) mb-4">
+                        Piezas de lanzamiento para presentar una
+                        temporada, un evento o una apertura.
+                    </p>
+
+                    <h4 class="text-xl mb-2">Alcance</h4>
+
+                    <p class="mb-4">
+                        Conecta las publicaciones con una página
+                        del evento.
+                    </p>
+
+                    <h4 class="text-xl mb-2">Beneficios</h4>
+
+                    <ul class="list-disc pl-5 mb-4">
+                        <li>Información vigente.</li>
+                        <li>Piezas adaptadas a cada canal.</li>
+                    </ul>
+
+                    <div class="bg-(--tint) rounded-2xl p-4">
+
+                        <h4 class="text-xl mb-2">Caso de ejemplo</h4>
+
+                        <p class="text-(--muted)">
+                            Un festival reúne cartelera,
+                            horarios y entradas.
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- Cómo trabajamos -->
+        <section class="bg-(--tint) px-4 py-16">
+
+            <div class="max-w-7xl mx-auto">
+
+                <h2 class="text-4xl mb-8">
+                    Cómo trabajamos
+                </h2>
+
+                <ol class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                    <li class="border-t-2 border-(--accent) pt-4">
+
+                        <p class="highlight text-3xl">01</p>
+
+                        <h3 class="text-2xl my-2">
+                            Descubrimiento
+                        </h3>
+
+                        <p class="text-(--muted)">
+                            Revisa qué busca el público y dónde
+                            se le dificulta llegar o reservar.
+                        </p>
+
+                    </li>
+
+                    <li class="border-t-2 border-(--accent) pt-4">
+
+                        <p class="highlight text-3xl">02</p>
+
+                        <h3 class="text-2xl my-2">
+                            Dirección creativa
+                        </h3>
+
+                        <p class="text-(--muted)">
+                            Propón una identidad y define qué
+                            piezas necesita el proyecto.
+                        </p>
+
+                    </li>
+
+                    <li class="border-t-2 border-(--accent) pt-4">
+
+                        <p class="highlight text-3xl">03</p>
+
+                        <h3 class="text-2xl my-2">
+                            Desarrollo
+                        </h3>
+
+                        <p class="text-(--muted)">
+                            Construye las piezas y prueba los
+                            recorridos en móvil y escritorio.
+                        </p>
+
+                    </li>
+
+                    <li class="border-t-2 border-(--accent) pt-4">
+
+                        <p class="highlight text-3xl">04</p>
+
+                        <h3 class="text-2xl my-2">
+                            Lanzamiento
+                        </h3>
+
+                        <p class="text-(--muted)">
+                            Publica, revisa enlaces y entrega
+                            los archivos acordados.
+                        </p>
+
+                    </li>
+
+                </ol>
+
+            </div>
+
+        </section>
+
+
+        <!-- Cierre -->
+        <section class="text-center px-4 py-16">
+
+            <h2 class="text-4xl md:text-5xl mb-6">
+                Cuéntanos qué necesitas construir
+            </h2>
+
+            <a href="contacto.html#formulario" class="primary-action">
+                Abrir el formulario
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="bg-(--surface) border-t border-(--line) px-4 py-8">
+
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+
+            <div>
+
+                <p class="text-2xl font-bold">
+                    ViceWave Studio
+                </p>
+
+                <p class="text-(--muted)">
+                    Estudio ficticio. Proyectos de demostración.
+                </p>
+
+            </div>
+
+            <nav class="flex flex-wrap justify-center gap-6" aria-label="Navegación del pie de página">
+
+                <a href="index.html">Inicio</a>
+
+                <a href="servicios.html" aria-current="page">
+                    Servicios
+                </a>
+
+                <a href="contacto.html">Contacto</a>
+
+            </nav>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
